@@ -1,6 +1,6 @@
 variable "region" {
   description = "the region name"
-  default     = "ap-southeast-1"
+  type        = string
 }
 variable "vpc_cidr" {
   description = "cidr range for vpc"
